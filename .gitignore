@@ -1,0 +1,41 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Java / Maven
+target/
+*.class
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local backups
+_pre_submission_backup_*/
+
+# Nested/old project copy
+/GigBridge/
+
+# Local testing files
+/gigbridgesql.sql
+/portfolio-test.png
+
+# Uploaded user files
+storage/uploads/*
+!storage/uploads/.gitkeep
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
